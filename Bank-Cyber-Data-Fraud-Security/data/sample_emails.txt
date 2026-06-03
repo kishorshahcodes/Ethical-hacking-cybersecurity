@@ -1,0 +1,3 @@
+Urgent: verify your bank login immediately
+Normal email about meeting
+Bank alert: password reset required
